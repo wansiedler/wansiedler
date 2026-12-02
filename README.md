@@ -27,7 +27,7 @@
 
 ### What do I do?
 
-I speak German, English, and Chinese, and have a strong command of data structures & algorithms.
+I speak German, English, Russian, and Chinese, and have a strong command of data structures & algorithms.
 
 I am fluent in TypeScript across backend and frontend environments, including Node.js (Nest, Express, Fastify), React (Next.js), Angular (Universal), Vue.js (Nuxt.js), and Svelte (SvelteKit). 
 On the backend, I leverage Python for Django, Flask, and FastAPI; Go for Fiber and gRPC microservices; Java for Spring Boot and Micronaut; Groovy for Grails; Ruby for Ruby on Rails; and PHP for Symfony.
@@ -84,7 +84,7 @@ and lead teams to do the same.
 
 - Oracle Certified Associate Java SE 8 Programmer
 
-- AWS Certified Developer - Professional
+- AWS Certified DevOps Engineer - Professional
 
 
 - Microsoft Azure Fundamentals AZ-900
@@ -100,11 +100,11 @@ and lead teams to do the same.
 ![Arbitrum](https://img.shields.io/badge/Arbitrum-28A0F0?style=for-the-badge&logo=arbitrum&logoColor=white)
 ![Optimism](https://img.shields.io/badge/Optimism-FF0420?style=for-the-badge&logo=optimism&logoColor=white)
 ![Polygon](https://img.shields.io/badge/Polygon-8247E5?style=for-the-badge&logo=polygon&logoColor=white)
-![Binance Smart Chain](https://img.shields.io/badge/Binance_Smart_Chain-F3BA2F?style=for-the-badge&logo=binance&logoColor=white)
+![BNB Chain](https://img.shields.io/badge/BNB_Chain-F3BA2F?style=for-the-badge&logo=binance&logoColor=white)
 ![Solana](https://img.shields.io/badge/Solana-000000?style=for-the-badge&logo=solana&logoColor=white)
 ![Aptos](https://img.shields.io/badge/Aptos-000000?style=for-the-badge&logo=aptos&logoColor=white)
 ![SUI](https://img.shields.io/badge/SUI-6CACE4?style=for-the-badge&logo=sui&logoColor=white)
-![Fantom](https://img.shields.io/badge/Fantom-1969FF?style=for-the-badge&logo=fantom&logoColor=white)
+![Sonic](https://img.shields.io/badge/Sonic-1969FF?style=for-the-badge&logoColor=white)
 ![Flow](https://img.shields.io/badge/Flow-00EF8B?style=for-the-badge&logo=flow&logoColor=white)
 ![Near](https://img.shields.io/badge/Near-000000?style=for-the-badge&logo=near&logoColor=white)
 ![Polkadot](https://img.shields.io/badge/Polkadot-E6007A?style=for-the-badge&logo=polkadot&logoColor=white)
