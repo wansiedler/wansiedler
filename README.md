@@ -39,7 +39,7 @@ I enjoy working with Terraform & Ansible in AWS and GCP environments.
 
 ### Who am I?
 
-I am a developer, technical consultant and ex-CTO with over 20 years of progressively challenging technical successes
+I am a developer, technical consultant and ex-CTO coding since 2001, with progressively challenging technical successes
 in diversified, cutting-edge technologies with demonstrated and proven ability to organize, train and lead cross-functional teams in achieving superior results, making me a team player and a leader with a strong sense of responsibility.
 
 I code everything that can be scripted, compiled or used as a microservice or a blockchain smart contract
@@ -84,7 +84,7 @@ and lead teams to do the same.
 
 - Oracle Certified Associate Java SE 8 Programmer
 
-- AWS Certified Developer - Professional"
+- AWS Certified Developer - Professional
 
 
 - Microsoft Azure Fundamentals AZ-900
