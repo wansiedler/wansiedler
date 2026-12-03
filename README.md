@@ -27,7 +27,7 @@
 
 ### What do I do?
 
-I speak German, English, Russian, and Chinese, and have a strong command of data structures & algorithms.
+I speak German, English, and Chinese, and have a strong command of data structures & algorithms.
 
 I am fluent in TypeScript across backend and frontend environments, including Node.js (Nest, Express, Fastify), React (Next.js), Angular (Universal), Vue.js (Nuxt.js), and Svelte (SvelteKit). 
 On the backend, I leverage Python for Django, Flask, and FastAPI; Go for Fiber and gRPC microservices; Java for Spring Boot and Micronaut; Groovy for Grails; Ruby for Ruby on Rails; and PHP for Symfony.
